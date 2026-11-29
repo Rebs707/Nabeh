@@ -32,6 +32,14 @@ In microphone mode, Nabeh only hears what your microphone hears. With headphones
 - **Use speakers.** This is the simplest option: the microphone picks up both sides.
 - **Use Screenpipe as the audio source.** It also records your system audio, so Nabeh hears the other side too. Screenpipe even labels speakers as `[You]` and `[Other]`. See [Screenpipe](https://github.com/mediar-ai/screenpipe).
 
+## Troubleshooting
+
+- **Amber dot / microphone blocked:** Click the lock icon in the browser address bar, allow microphone access, and reload the page.
+- **Couldn't reach model:** Make sure Ollama is running and the model is downloaded. For the default model, run `ollama pull llama3.1`.
+- **Missing API key:** Paste your key in Settings, or add it to `.env.local` using the variable names in `.env.local.example`.
+- **Nothing heard with headphones:** See [Using headphones](#using-headphones) for audio source options.
+- **Firefox or Safari:** Microphone mode requires Chrome or Edge.
+
 # Screenshot
 <img width="1912" height="1082" alt="Screenshot 2026-11-26 145425" src="https://github.com/user-attachments/assets/3912bc6d-c681-4841-9fbf-e0a9a412626a" />
 
