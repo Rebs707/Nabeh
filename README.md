@@ -40,7 +40,7 @@ In microphone mode, Nabeh only hears what your microphone hears. With headphones
 - HTTPS is required for microphone access when connecting through a local network IP address.
 - Install [mkcert](https://github.com/FiloSottile/mkcert), run `mkcert -install`, and generate a certificate for your computer's IP using `mkcert -cert-file phone.pem -key-file phone-key.pem <your-computer-ip>`.
 - Start Next.js with `--experimental-https --experimental-https-key phone-key.pem --experimental-https-cert phone.pem --experimental-https-ca rootCA.pem`.
-- Install the mkcert root CA certificate (`rootCA.pem`) on your phone or tablet, then open `https://<your-computer-ip>:3000` in Chrome or Edge and allow microphone access.
+- Install the mkcert root CA certificate (`rootCA.pem`) on your phone or tablet, then open `https://<your-computer-ip>:3000` in Chrome or Edge. If prompted, accept the certificate warning to continue, then allow microphone access.
 - Model selection, API keys and other settings are stored per browser; configure them separately on your phone or tablet.
 
 ## Troubleshooting
